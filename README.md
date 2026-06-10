@@ -49,9 +49,3 @@ src/
 - `npm run build` — production build
 - `npm run start` — run production server
 - `npm run lint` — ESLint
-
-## Submission Checklist
-
-- [ ] Push to a public GitHub/GitLab repo
-- [ ] Record a short demo video (range selection, notes, responsiveness)
-- [ ] Optional: deploy to Vercel, Netlify, or GitHub Pages
