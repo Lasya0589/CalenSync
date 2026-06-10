@@ -43,9 +43,3 @@ src/
   lib/              # Date helpers and localStorage utilities
 ```
 
-## Scripts
-
-- `npm run dev` — start development server
-- `npm run build` — production build
-- `npm run start` — run production server
-- `npm run lint` — ESLint
